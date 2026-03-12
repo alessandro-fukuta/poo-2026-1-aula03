@@ -1,0 +1,15 @@
+C:\AULAS POO\poo_aula03\bin\Debug\net9.0\poo_aula03.exe
+C:\AULAS POO\poo_aula03\bin\Debug\net9.0\poo_aula03.deps.json
+C:\AULAS POO\poo_aula03\bin\Debug\net9.0\poo_aula03.runtimeconfig.json
+C:\AULAS POO\poo_aula03\bin\Debug\net9.0\poo_aula03.dll
+C:\AULAS POO\poo_aula03\bin\Debug\net9.0\poo_aula03.pdb
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.GeneratedMSBuildEditorConfig.editorconfig
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.AssemblyInfoInputs.cache
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.AssemblyInfo.cs
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.csproj.CoreCompileInputs.cache
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.sourcelink.json
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.dll
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\refint\poo_aula03.dll
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.pdb
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\poo_aula03.genruntimeconfig.cache
+C:\AULAS POO\poo_aula03\obj\Debug\net9.0\ref\poo_aula03.dll

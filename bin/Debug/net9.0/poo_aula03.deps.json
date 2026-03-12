@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "poo_aula03/1.0.0": {
+        "runtime": {
+          "poo_aula03.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "poo_aula03/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
